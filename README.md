@@ -59,6 +59,7 @@ Resources for securing agents that use tools, install extensions, and act with a
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) – Local-first security layer for reviewing agent actions, managing approvals, and detecting risky tools, plugins, and skills.
 - [OWASP Agentic Skills Top 10](https://owasp.org/www-project-agentic-skills-top-10/) – Risk taxonomy and mitigation guidance for malicious and vulnerable AI agent skills.
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) – Scanner for agent skills, MCP servers, and agent configurations.
+- [YPipe](https://ypipe.com/) – Self-hosted KnowledgePipe Context and MCP platform with deterministic PII/secret redaction and multi-tenant isolation.
 
 ## Data Security & Poisoning
 

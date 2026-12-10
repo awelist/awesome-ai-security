@@ -55,6 +55,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 Resources for securing agents that use tools, install extensions, and act with application privileges.
 
 - [AgentGateway](https://github.com/agentgateway/agentgateway) – Open-source gateway providing authentication, authorization, and policy controls for agent, LLM, and MCP connectivity.
+- [AgentTaint](https://github.com/Marouane2005/AgentTaint) – Stdio MCP proxy that traces where a tool call's sensitive arguments came from and returns ALLOW, CONFIRM or BLOCK.
 - [Aguara](https://github.com/garagon/aguara) – Static analysis of agent instructions, skills, MCP configurations, and software supply-chain risks.
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) – Local-first security layer for reviewing agent actions, managing approvals, and detecting risky tools, plugins, and skills.
 - [OWASP Agentic Skills Top 10](https://owasp.org/www-project-agentic-skills-top-10/) – Risk taxonomy and mitigation guidance for malicious and vulnerable AI agent skills.
